@@ -35,10 +35,10 @@ The following code snippet is responsible for controlling the servo motor. It st
 I chose to have it move to the left (up when in the stand) for when the actual answer (supplied by the API) was TRUE and to the right (down when in the stand) for FALSE. Since the display already informs the user about their guess in relation to the expectation, I wanted it to be an alternative visualisation of the actual answer. 
 ```c++
 if (currentCorrectAnswer.equalsIgnoreCase("True")) {
-    servoTimer.write(0);
-  } else {
-    servoTimer.write(180);
-  }
+  servoTimer.write(0);
+} else {
+  servoTimer.write(180);
+}
 ```
 A suggestion from the showcase and that I hadn't noticied before is to update the orientations written from horizontal (left/right) to vertical (up/down) to better suit how it looks when in the stand. So that is something that can be further explored. 
 
