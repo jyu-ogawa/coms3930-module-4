@@ -22,7 +22,7 @@ To change the design interface, mostly look for the use of '''tft.fillScreen''' 
 ```
 To change the game functionality: 
 * ```const unsigned long fetchInterval = 60000;``` : change the interval between GETs when user is inactive (1min);
-* ` ``String url = "https://opentdb.com/api.php?amount=1&category=19&type=boolean";```: determine the Web API used for the program;
+* ```String url = "https://opentdb.com/api.php?amount=1&category=19&type=boolean";``` : determine the Web API used for the program;
 
 
 <img width="4096" height="3072" alt="mod4_gallery" src="https://github.com/user-attachments/assets/2ac00d10-938d-4cd7-8e87-be45347d93db" />
