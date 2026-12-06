@@ -10,7 +10,7 @@ For hardware and fabrication:
 - Servo Motor (SG90)
 - Jumper Wires
 - 3D printed servo motor horn and enclosure
-* connection to a computer/Arduino IDE through USB-C cable. 
++ connection to a computer/Arduino IDE through USB-C cable. 
 
 The software relies on Arduino IDE to fetch information from the Math Trivia API (https://opentdb.com/api.php?amount=1&category=19&type=boolean) and communicate with the built-in-display and the servo motor. 
 
