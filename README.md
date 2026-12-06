@@ -5,9 +5,14 @@ The goal for Module 4 was to connect to a web service to retrieve information an
 <img width="500" height="500" alt="mo4_device_gif" src="https://github.com/user-attachments/assets/f2ee7410-31e6-4c18-841d-c0d4241637b0" />
 
 # Components
-For hardware:
+For hardware and fabrication:
 - ESP32
 - Servo Motor (SG90)
+- Jumper Wires
+- 3D printed servo motor horn and enclosure
+* connection to a computer/Arduino IDE through USB-C cable. 
+
+The software relies on Arduino IDE to fetch information from the Math Trivia API (https://opentdb.com/api.php?amount=1&category=19&type=boolean) and communicate with the built-in-display and the servo motor. 
 
 <img width="4096" height="3072" alt="mod4_gallery" src="https://github.com/user-attachments/assets/2ac00d10-938d-4cd7-8e87-be45347d93db" />
 
